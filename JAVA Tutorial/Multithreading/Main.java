@@ -3,13 +3,12 @@ class MyThread extends Thread {
     public void run() {
 
         try {
-            System.out.println("Thread is running");
+        System.out.println("Thread is Running");
 
-            Thread.sleep(1000);
+        Thread.sleep(1000);
 
-            System.out.println("Thread Execution Completed");
+        System.out.println("Thread is Executed");
         }
-
         catch(InterruptedException e) {
             System.out.println(e);
         }
