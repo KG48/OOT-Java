@@ -11,7 +11,7 @@ class Shared {
 
             System.out.println("Producer completed Work");
 
-            notify();
+            notify();  // Wakes a waiting thread but does not immediately realease the lock
 
         }
         catch(InterruptedException e) {
@@ -25,7 +25,7 @@ class Shared {
 
             System.out.println("Consumer is waiting ...");
 
-            wait();
+            wait(); // released the objects monitor lock
 
             System.out.println("Consumer recieve notification");
         }
